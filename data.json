@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:36:10.901Z",
+ "updated": "2026-12-07T16:51:25.225Z",
  "fr": [
   {
    "id": "2026DD1154173",
@@ -14950,5 +14950,106 @@
    "url": "https://www.sec.gov/Archives/edgar/data/2113214/000119312526450510/ownership.xml"
   }
  ],
- "frUpdated": "2026-12-05T10:36:09.040Z"
+ "frUpdated": "2026-12-07T16:51:23.572Z",
+ "picks": {
+  "updated": "2026-12-07T16:51:25.222Z",
+  "us": [],
+  "fr": [
+   {
+    "societe": "ABIVAX",
+    "isin": "",
+    "score": 7,
+    "insider": {
+     "score": 7,
+     "buys": 8,
+     "buyers": 8,
+     "level": 3,
+     "total": 1804836.27,
+     "avgPx": 68.2277,
+     "first": "2026-11-25",
+     "last": "2026-11-27"
+    },
+    "sells": {
+     "n": 0,
+     "hard": 0
+    }
+   },
+   {
+    "societe": "CEGEDIM",
+    "isin": "FR0000053506",
+    "score": 7,
+    "insider": {
+     "score": 7,
+     "buys": 5,
+     "buyers": 3,
+     "level": 3,
+     "total": 768137.77,
+     "avgPx": 8.8187,
+     "first": "2026-11-20",
+     "last": "2026-11-26"
+    },
+    "sells": {
+     "n": 0,
+     "hard": 0
+    }
+   },
+   {
+    "societe": "ROCHE BOBOIS SA",
+    "isin": "",
+    "score": 7,
+    "insider": {
+     "score": 7,
+     "buys": 16,
+     "buyers": 2,
+     "level": 3,
+     "total": 187194.49,
+     "avgPx": 17.4329,
+     "first": "2026-11-09",
+     "last": "2026-12-02"
+    },
+    "sells": {
+     "n": 0,
+     "hard": 0
+    }
+   },
+   {
+    "societe": "VENTE-UNIQUE.COM",
+    "isin": "FR0010766667",
+    "score": 6.5,
+    "insider": {
+     "score": 6.5,
+     "buys": 3,
+     "buyers": 2,
+     "level": 3,
+     "total": 49754.96,
+     "avgPx": 15.9932,
+     "first": "2026-11-20",
+     "last": "2026-11-20"
+    },
+    "sells": {
+     "n": 0,
+     "hard": 0
+    }
+   },
+   {
+    "societe": "WORLDLINE",
+    "isin": "FR00140182K6",
+    "score": 5,
+    "insider": {
+     "score": 5,
+     "buys": 2,
+     "buyers": 2,
+     "level": 2,
+     "total": 139069.68,
+     "avgPx": 8.8242,
+     "first": "2026-11-27",
+     "last": "2026-11-27"
+    },
+    "sells": {
+     "n": 0,
+     "hard": 0
+    }
+   }
+  ]
+ }
 }
