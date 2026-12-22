@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:37:50.457Z",
+ "updated": "2026-12-22T03:50:34.277Z",
  "fr": [
   {
    "id": "2026DD1166877",
@@ -5253,7 +5253,7 @@
    "url": "https://www.sec.gov/Archives/edgar/data/2141914/000153658826000046/primary_doc.xml"
   }
  ],
- "frOk": true,
+ "frOk": false,
  "usOk": false,
  "counts": {
   "fr": 254,
@@ -17315,7 +17315,7 @@
  ],
  "frUpdated": "2026-12-21T21:37:48.839Z",
  "picks": {
-  "updated": "2026-12-21T12:51:23.849Z",
+  "updated": "2026-12-22T03:50:34.274Z",
   "us": [],
   "fr": [
    {
