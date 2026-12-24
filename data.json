@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:31:23.068Z",
+ "updated": "2026-12-24T01:20:20.623Z",
  "fr": [
   {
    "id": "2026DD1167540",
@@ -18027,9 +18027,9 @@
    "url": "https://www.sec.gov/Archives/edgar/data/2113214/000119312526450510/ownership.xml"
   }
  ],
- "frUpdated": "2026-12-23T19:31:21.434Z",
+ "frUpdated": "2026-12-24T01:20:18.893Z",
  "picks": {
-  "updated": "2026-12-23T08:42:41.321Z",
+  "updated": "2026-12-24T01:20:20.618Z",
   "us": [],
   "fr": [
    {
@@ -18090,25 +18090,6 @@
     }
    },
    {
-    "societe": "CEGEDIM",
-    "isin": "FR0000053506",
-    "score": 6.5,
-    "insider": {
-     "score": 6.5,
-     "buys": 4,
-     "buyers": 3,
-     "level": 3,
-     "total": 763762.77,
-     "avgPx": 8.8191,
-     "first": "2026-11-23",
-     "last": "2026-11-26"
-    },
-    "sells": {
-     "n": 0,
-     "hard": 0
-    }
-   },
-   {
     "societe": "TXCOM",
     "isin": "",
     "score": 6.5,
@@ -18121,6 +18102,25 @@
      "avgPx": 9.0419,
      "first": "2026-12-04",
      "last": "2026-12-17"
+    },
+    "sells": {
+     "n": 0,
+     "hard": 0
+    }
+   },
+   {
+    "societe": "WENDEL",
+    "isin": "",
+    "score": 5,
+    "insider": {
+     "score": 5,
+     "buys": 2,
+     "buyers": 2,
+     "level": 2,
+     "total": 4094640,
+     "avgPx": 224.7826,
+     "first": "2026-12-01",
+     "last": "2026-12-08"
     },
     "sells": {
      "n": 0,
