@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:16:10.399Z",
+ "updated": "2026-12-26T01:03:00.053Z",
  "fr": [
   {
    "id": "2026DD1167540",
@@ -18027,9 +18027,9 @@
    "url": "https://www.sec.gov/Archives/edgar/data/2113214/000119312526450510/ownership.xml"
   }
  ],
- "frUpdated": "2026-12-25T19:16:08.784Z",
+ "frUpdated": "2026-12-26T01:02:58.186Z",
  "picks": {
-  "updated": "2026-12-25T01:13:28.663Z",
+  "updated": "2026-12-26T01:03:00.051Z",
   "us": [],
   "fr": [
    {
@@ -18057,12 +18057,12 @@
     "score": 7,
     "insider": {
      "score": 7,
-     "buys": 8,
-     "buyers": 8,
+     "buys": 7,
+     "buyers": 7,
      "level": 3,
-     "total": 1804836.27,
-     "avgPx": 68.2277,
-     "first": "2026-11-25",
+     "total": 795000.42,
+     "avgPx": 72.5819,
+     "first": "2026-11-26",
      "last": "2026-11-27"
     },
     "sells": {
@@ -18076,12 +18076,12 @@
     "score": 7,
     "insider": {
      "score": 7,
-     "buys": 11,
+     "buys": 10,
      "buyers": 2,
      "level": 3,
-     "total": 153274.96,
-     "avgPx": 16.3476,
-     "first": "2026-11-25",
+     "total": 146629.76,
+     "avgPx": 16.3358,
+     "first": "2026-12-01",
      "last": "2026-12-21"
     },
     "sells": {
