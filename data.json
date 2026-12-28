@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:34:28.171Z",
+ "updated": "2026-12-28T14:03:36.167Z",
  "fr": [
   {
    "id": "2026DD1167540",
@@ -18027,9 +18027,9 @@
    "url": "https://www.sec.gov/Archives/edgar/data/2113214/000119312526450510/ownership.xml"
   }
  ],
- "frUpdated": "2026-12-26T08:34:26.588Z",
+ "frUpdated": "2026-12-28T14:03:34.503Z",
  "picks": {
-  "updated": "2026-12-26T01:03:00.051Z",
+  "updated": "2026-12-28T14:03:36.165Z",
   "us": [],
   "fr": [
    {
@@ -18045,25 +18045,6 @@
      "avgPx": 3.9926,
      "first": "2026-12-09",
      "last": "2026-12-18"
-    },
-    "sells": {
-     "n": 0,
-     "hard": 0
-    }
-   },
-   {
-    "societe": "ABIVAX",
-    "isin": "",
-    "score": 7,
-    "insider": {
-     "score": 7,
-     "buys": 7,
-     "buyers": 7,
-     "level": 3,
-     "total": 795000.42,
-     "avgPx": 72.5819,
-     "first": "2026-11-26",
-     "last": "2026-11-27"
     },
     "sells": {
      "n": 0,
@@ -18121,6 +18102,25 @@
      "avgPx": 224.7826,
      "first": "2026-12-01",
      "last": "2026-12-08"
+    },
+    "sells": {
+     "n": 0,
+     "hard": 0
+    }
+   },
+   {
+    "societe": "FREELANCE.COM",
+    "isin": "",
+    "score": 5,
+    "insider": {
+     "score": 5,
+     "buys": 2,
+     "buyers": 2,
+     "level": 2,
+     "total": 379258.14,
+     "avgPx": 2.2188,
+     "first": "2026-12-07",
+     "last": "2026-12-09"
     },
     "sells": {
      "n": 0,
