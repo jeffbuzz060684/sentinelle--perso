@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:29:09.739Z",
+ "updated": "2027-01-01T01:51:21.517Z",
  "fr": [
   {
    "id": "2026DD1168481",
@@ -19251,9 +19251,9 @@
    "url": "https://www.sec.gov/Archives/edgar/data/2113214/000119312526450510/ownership.xml"
   }
  ],
- "frUpdated": "2026-12-31T20:29:08.096Z",
+ "frUpdated": "2027-01-01T01:51:19.852Z",
  "picks": {
-  "updated": "2026-12-31T09:18:53.549Z",
+  "updated": "2027-01-01T01:51:21.514Z",
   "us": [],
   "fr": [
    {
@@ -19281,12 +19281,12 @@
     "score": 7,
     "insider": {
      "score": 7,
-     "buys": 11,
+     "buys": 9,
      "buyers": 2,
      "level": 3,
-     "total": 148342.26,
-     "avgPx": 16.3265,
-     "first": "2026-12-01",
+     "total": 143342.26,
+     "avgPx": 16.3148,
+     "first": "2026-12-02",
      "last": "2026-12-28"
     },
     "sells": {
@@ -19314,25 +19314,6 @@
     }
    },
    {
-    "societe": "WENDEL",
-    "isin": "",
-    "score": 5,
-    "insider": {
-     "score": 5,
-     "buys": 2,
-     "buyers": 2,
-     "level": 2,
-     "total": 4094640,
-     "avgPx": 224.7826,
-     "first": "2026-12-01",
-     "last": "2026-12-08"
-    },
-    "sells": {
-     "n": 0,
-     "hard": 0
-    }
-   },
-   {
     "societe": "ATLAND",
     "isin": "",
     "score": 5,
@@ -19345,6 +19326,25 @@
      "avgPx": 28.5,
      "first": "2026-12-30",
      "last": "2026-12-30"
+    },
+    "sells": {
+     "n": 0,
+     "hard": 0
+    }
+   },
+   {
+    "societe": "FREELANCE.COM",
+    "isin": "",
+    "score": 5,
+    "insider": {
+     "score": 5,
+     "buys": 2,
+     "buyers": 2,
+     "level": 2,
+     "total": 379258.14,
+     "avgPx": 2.2188,
+     "first": "2026-12-07",
+     "last": "2026-12-09"
     },
     "sells": {
      "n": 0,
